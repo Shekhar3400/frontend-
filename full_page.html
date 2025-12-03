@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>UI Components — Full Page</title>
+  <meta name="description" content="Pixel-perfect UI components built with Tailwind CSS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>html { scroll-behavior: smooth; }</style>
+</head>
+<body class="font-inter bg-[#f8fafc] text-slate-800">
+  <header class="sticky top-0 z-40 backdrop-blur-sm">
+    <nav class="max-w-screen-xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-[#2563eb] flex items-center justify-center text-white font-semibold">BD</div>
+        <span class="text-xl font-semibold text-[#0f172a]">BrandD</span>
+      </a>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#home" class="text-slate-700 hover:text-[#2563eb]">Home</a>
+        <a href="#features" class="text-slate-700 hover:text-[#2563eb]">Features</a>
+        <a href="#contact" class="text-slate-700 hover:text-[#2563eb]">Contact</a>
+        <button class="bg-[#2563eb] text-white rounded-lg py-3 px-6 font-medium hover:brightness-110">Get Started</button>
+      </div>
+      <button id="mobileMenuButton" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-slate-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </nav>
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-200 shadow-sm">
+      <div class="px-6 py-4 space-y-3">
+        <a href="#home" class="block text-slate-700">Home</a>
+        <a href="#features" class="block text-slate-700">Features</a>
+        <a href="#contact" class="block text-slate-700">Contact</a>
+        <button class="w-full bg-[#2563eb] text-white rounded-lg py-3 px-6 font-medium hover:brightness-110">Get Started</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="py-20">
+      <div class="max-w-screen-xl mx-auto px-6 flex flex-col-reverse lg:flex-row items-center gap-12">
+        <div class="w-full lg:w-1/2">
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0f172a] leading-tight">Design delightful interfaces — faster.</h1>
+          <p class="mt-4 text-slate-600 max-w-xl">Build pixel-perfect, responsive UIs with a modern Tailwind system designed for speed and clarity. Ship features confidently.</p>
+          <div class="mt-6 flex flex-col sm:flex-row gap-3 sm:gap-4">
+            <a href="#contact" class="bg-[#2563eb] text-white rounded-lg py-3 px-6 font-medium hover:brightness-110 inline-block">Get Started</a>
+            <a href="#features" class="inline-flex items-center justify-center rounded-lg py-3 px-6 font-medium border border-slate-200">Learn More</a>
+          </div>
+        </div>
+        <div class="w-full lg:w-1/2">
+          <img src="https://images.unsplash.com/photo-1526378724498-7b3b8f9c9f9b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=abcd" alt="Illustration" class="w-full rounded-xl shadow-md border border-slate-200">
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="py-20 bg-transparent">
+      <div class="max-w-screen-xl mx-auto px-6">
+        <div class="text-center mb-10">
+          <h2 class="text-2xl font-bold text-[#0f172a]">Features</h2>
+          <p class="mt-2 text-slate-600">Everything you need to build beautiful, reliable interfaces.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="rounded-xl shadow-md border border-slate-200 p-6 bg-white">
+            <div class="w-12 h-12 rounded-lg bg-[#eef2ff] flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-[#2563eb]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 1.343-3 3v6h6v-6c0-1.657-1.343-3-3-3z"/>
+              </svg>
+            </div>
+            <h3 class="mt-4 font-semibold text-[#0f172a]">Components Library</h3>
+            <p class="mt-2 text-slate-600 text-sm">Reusable, accessible components ready for production.</p>
+          </div>
+          <div class="rounded-xl shadow-md border border-slate-200 p-6 bg-white">
+            <div class="w-12 h-12 rounded-lg bg-[#eef2ff] flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-[#2563eb]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m2 0a8 8 0 11-16 0 8 8 0 0116 0z"/>
+              </svg>
+            </div>
+            <h3 class="mt-4 font-semibold text-[#0f172a]">Responsive by Default</h3>
+            <p class="mt-2 text-slate-600 text-sm">Mobile-first utilities make layouts effortless.</p>
+          </div>
+          <div class="rounded-xl shadow-md border border-slate-200 p-6 bg-white">
+            <div class="w-12 h-12 rounded-lg bg-[#eef2ff] flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-[#2563eb]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+              </svg>
+            </div>
+            <h3 class="mt-4 font-semibold text-[#0f172a]">Performance Focused</h3>
+            <p class="mt-2 text-slate-600 text-sm">Optimized markup and styles for fast load times.</p>
+          </div>
+          <div class="rounded-xl shadow-md border border-slate-200 p-6 bg-white">
+            <div class="w-12 h-12 rounded-lg bg-[#eef2ff] flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-[#2563eb]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v4a1 1 0 001 1h3m10 0h3a1 1 0 001-1V7M8 21h8"/>
+              </svg>
+            </div>
+            <h3 class="mt-4 font-semibold text-[#0f172a]">Accessibility</h3>
+            <p class="mt-2 text-slate-600 text-sm">Semantic markup and ARIA-ready components.</p>
+          </div>
+          <div class="rounded-xl shadow-md border border-slate-200 p-6 bg-white">
+            <div class="w-12 h-12 rounded-lg bg-[#eef2ff] flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-[#2563eb]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h4l3 8 4-16 3 8h4"/>
+              </svg>
+            </div>
+            <h3 class="mt-4 font-semibold text-[#0f172a]">Design Tokens</h3>
+            <p class="mt-2 text-slate-600 text-sm">Consistent colors, spacing, and type scales.</p>
+          </div>
+          <div class="rounded-xl shadow-md border border-slate-200 p-6 bg-white">
+            <div class="w-12 h-12 rounded-lg bg-[#eef2ff] flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-[#2563eb]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 1.343-3 3v6h6v-6c0-1.657-1.343-3-3-3z"/>
+              </svg>
+            </div>
+            <h3 class="mt-4 font-semibold text-[#0f172a]">Customizable</h3>
+            <p class="mt-2 text-slate-600 text-sm">Easily adapt tokens and components to brands.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-20">
+      <div class="max-w-screen-xl mx-auto px-6">
+        <div class="rounded-xl shadow-md border border-slate-200 p-6 bg-white max-w-3xl mx-auto">
+          <h2 class="text-2xl font-semibold text-[#0f172a]">Get in touch</h2>
+          <p class="mt-2 text-slate-600">Send us a message and we'll get back to you shortly.</p>
+          <form class="mt-6 grid grid-cols-1 gap-4" novalidate>
+            <label class="block">
+              <span class="text-sm text-slate-700">Full name</span>
+              <input required placeholder="Your full name" class="mt-1 block w-full rounded-lg border border-slate-200 p-3" type="text" name="name" />
+            </label>
+            <label class="block">
+              <span class="text-sm text-slate-700">Email</span>
+              <input required placeholder="you@company.com" class="mt-1 block w-full rounded-lg border border-slate-200 p-3" type="email" name="email" />
+            </label>
+            <label class="block">
+              <span class="text-sm text-slate-700">Phone</span>
+              <input placeholder="+91 98765 43210" class="mt-1 block w-full rounded-lg border border-slate-200 p-3" type="tel" name="phone" pattern="[0-9+\- ]{7,}" />
+            </label>
+            <label class="block">
+              <span class="text-sm text-slate-700">Message</span>
+              <textarea required placeholder="Your message" class="mt-1 block w-full rounded-lg border border-slate-200 p-3 h-28" name="message"></textarea>
+            </label>
+            <div class="flex justify-end">
+              <button class="bg-[#2563eb] text-white rounded-lg py-3 px-6 font-medium hover:brightness-110" type="submit">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-12 bg-white border-t border-slate-200">
+    <div class="max-w-screen-xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-6">
+      <div>
+        <div class="flex items-center gap-3 mb-3">
+          <div class="w-10 h-10 rounded-lg bg-[#2563eb] flex items-center justify-center text-white font-semibold">BD</div>
+          <span class="font-semibold text-[#0f172a]">BrandD</span>
+        </div>
+        <p class="text-slate-600 text-sm">Building elegant, accessible interfaces with care and performance.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-2">Quick links</h4>
+        <ul class="space-y-2 text-slate-600 text-sm">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-2">Contact</h4>
+        <p class="text-slate-600 text-sm">hello@brandd.com<br/>+91 98765 43210</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-2">Follow</h4>
+        <div class="flex gap-3">
+          <a href="#" aria-label="Twitter" class="p-2 rounded-lg border border-slate-200"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M8 19c7 0 11-6 11-11v-.5A7.8 7.8 0 0022 5a7.7 7.7 0 01-2.2.6A3.9 3.9 0 0021.4 4a7.8 7.8 0 01-2.5.9A3.9 3.9 0 0012 8.4a11 11 0 01-8-4 3.9 3.9 0 001.2 5.2A3.8 3.8 0 012 9.7v.1A3.9 3.9 0 003.9 14a3.9 3.9 0 01-1.7.1 3.9 3.9 0 003.6 2.7A7.8 7.8 0 012 18.6 11 11 0 008 19z"/></svg></a>
+          <a href="#" aria-label="GitHub" class="p-2 rounded-lg border border-slate-200"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A12 12 0 000 12.6c0 5.3 3.4 9.8 8.2 11.4.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.5-1.2-1.2-1.5-1.2-1.5-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 .1 1.6-.7 1.8-1 .4-.9 1-1.4 1.9-1.6-.3-.7-.7-1.3-1.3-1.6-2.7-.3-5.5-1.4-5.5-6A4.6 4.6 0 016.4 6.4 4.3 4.3 0 016.4 4s1-.3 3.3 1.3a11.5 11.5 0 016 0C17 3.7 18 4 18 4a4.4 4.4 0 010 2.4c-.1 4.6-2.9 5.6-5.6 6 .4.3.8 1 .8 2v3c0 .3.2.7.8.6A12 12 0 0024 12.6 12 12 0 0012 .5z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="mt-8 text-center text-slate-500 text-sm">© 2025 BrandD. All rights reserved.</div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('mobileMenuButton');
+    const menu = document.getElementById('mobileMenu');
+    btn.addEventListener('click', ()=> menu.classList.toggle('hidden'));
+    window.addEventListener('scroll', ()=>{
+      const header = document.querySelector('header');
+      if(window.scrollY>10) header.classList.add('bg-white','shadow-md'); else header.classList.remove('bg-white','shadow-md');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-inter bg-[#f8fafc]">
+  <section class="py-20">
+    <div class="max-w-screen-xl mx-auto px-6">
+      <div class="rounded-xl shadow-md border border-slate-200 p-6 bg-white max-w-3xl mx-auto">
+        <h2 class="text-2xl font-semibold text-[#0f172a]">Get in touch</h2>
+        <p class="mt-2 text-slate-600">Send us a message and we'll get back to you shortly.</p>
+        <form class="mt-6 grid grid-cols-1 gap-4" novalidate>
+          <label class="block">
+            <span class="text-sm text-slate-700">Full name</span>
+            <input required placeholder="Your full name" class="mt-1 block w-full rounded-lg border border-slate-200 p-3" type="text" name="name" />
+          </label>
+          <label class="block">
+            <span class="text-sm text-slate-700">Email</span>
+            <input required placeholder="you@company.com" class="mt-1 block w-full rounded-lg border border-slate-200 p-3" type="email" name="email" />
+          </label>
+          <label class="block">
+            <span class="text-sm text-slate-700">Phone</span>
+            <input placeholder="+91 98765 43210" class="mt-1 block w-full rounded-lg border border-slate-200 p-3" type="tel" name="phone" pattern="[0-9+\- ]{7,}" />
+          </label>
+          <label class="block">
+            <span class="text-sm text-slate-700">Message</span>
+            <textarea required placeholder="Your message" class="mt-1 block w-full rounded-lg border border-slate-200 p-3 h-28" name="message"></textarea>
+          </label>
+          <div class="flex justify-end">
+            <button class="bg-[#2563eb] text-white rounded-lg py-3 px-6 font-medium hover:brightness-110" type="submit">Send Message</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
